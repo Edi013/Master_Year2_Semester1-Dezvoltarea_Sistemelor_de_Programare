@@ -4,6 +4,8 @@ import java.io.*;
 import java.util.HashMap;
 import java.util.Map;
 
+// Hm 1 Ex 1
+
 public class ApacheLogSplitter {
 
     public static void main(String[] args) {
